@@ -129,7 +129,8 @@ let databaseSchema = [
       'agpl-3.0',
       'gpl-3.0',
       'unknown',
-      'proprietary'
+      'proprietary',
+      'busl-1.1'
     ]
   },
   {

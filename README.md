@@ -62,6 +62,7 @@ For filtering based on language, backend etc. Check out the [Website](https://aw
 |Vulcan|https://github.com/digitalocean/vulcan|dead|go|cassandra|http|promql|apache-2.0|
 |Warp10|https://github.com/senx/warp10-platform|active|java|leveldb,hbase|http|warpscript|apache-2.0|
 |Xephon-K|https://github.com/xephonhq/xephon-k|dead|go|cassandra,localfs|http,grpc|json|mit|
+|ZeptoDB|https://github.com/ZeptoDB/ZeptoDB|active|c++|memory,localfs,s3|http,grpc|sql,python|busl-1.1|
 
 <!--DBTABLE_END-->
 

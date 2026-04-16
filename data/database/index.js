@@ -53,6 +53,7 @@ import { victoriametrics } from './victoriametrics.js'
 import { vulcan } from './vulcan.js'
 import { warp10 } from './warp10.js'
 import { xephonk } from './xephonk.js'
+import { zeptodb } from './zeptodb.js'
 
 let databases = [
   akumuli,
@@ -108,6 +109,7 @@ let databases = [
   vulcan,
   warp10,
   xephonk,
+  zeptodb,
 ]
 
 export { databaseSchema, databases }
